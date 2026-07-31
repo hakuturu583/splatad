@@ -109,6 +109,16 @@ setup(
         "typing_extensions; python_version<'3.8'",
     ],
     extras_require={
+        # T4 dataset support. Install them by `pip install gsplat[t4]`.
+        # t4-devkit is not published on PyPI, so it is pinned to the release tag.
+        "t4": [
+            "t4-devkit @ git+https://github.com/tier4/t4-devkit.git@v0.8.0",
+            "wandb",
+            "imageio",
+            "pillow",
+            "scikit-learn",
+            "tyro",
+        ],
         # dev dependencies. Install them by `pip install gsplat[dev]`
         "dev": [
             "black[jupyter]==22.3.0",
